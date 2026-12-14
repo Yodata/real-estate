@@ -90,6 +90,7 @@ _an agent, office or organization profile was added_
         "IsTeamQueue": false,
         "TeamQueueTeamId": "https://null.bhhs.hsfaffiliates.com/profile/card#me",
         "agentWebsiteType": "Agent Profile",
+        "NARMemberID":"00301Ales",
         "displayTestimonials": true,
         "displayZillowReviews": false,
         "displayRateMyAgentReviews": true,
@@ -97,6 +98,7 @@ _an agent, office or organization profile was added_
         "vendorEmailOptout": false,
         "excludeFromBHHSConnect": false,
         "zillowShowcase": true,
+        "deactivationDate":"2026-11-13",
         "testAgent": false,
         "commercialDescription": "",
         "primaryBusinessType": "Residential",
@@ -373,6 +375,7 @@ _an agent, office or organization profile was added_
 | data.object.additionalProperty.messagingComplianceBusinessName | string  | Business Name  |
 | data.object.additionalProperty.primaryBusinessType                              | string                                | allowed (`"Commerical"`, `"Residential"`)                                                                                                                                                                                                                                                   |
 | data.object.additionalProperty.displayZillowReviews                             | boolean                               | displayZillowReviews status                                                                                                                                                                                                                                                                 |
+| data.object.additionalProperty.deactivationDate                             | string                               | deactivation Date    (`date-time`)                                                                                                                                                                                                                                                               |
 | data.object.additionalProperty.displayRateMyAgentReviews                        | boolean                               | displayRateMyAgentReviews status                                                                                                                                                                                                                                                            |
 | data.object.additionalProperty.UserType                                         | string                                | User Type                                                                                                                                                                                                                                                                                   |
 | data.object.additionalProperty.OfficeDBA                                        | string                                | Office DBA                                                                                                                                                                                                                                                                                  |
@@ -388,6 +391,7 @@ _an agent, office or organization profile was added_
 | data.object.additionalProperty.Status                                           | string                                | allowed Status                                                                                                                                                                                                                                                                              |
 | data.object.additionalProperty.wpFooter                                         | array                                 | list of wpFooter                                                                                                                                                                                                                                                                            |
 | data.object.additionalProperty.BrokerID                                         | string                                | broker id                                                                                                                                                                                                                                                                                   |
+| data.object.additionalProperty.NARMemberID                           | string                               |      NARMember ID                                                                                                                                                                                                                                         |
 | data.object.additionalProperty.excludeFromBHHSConnect                           | boolean                               | excludeFromBHHSConnect (`"true"`, `"false"`)                                                                                                                                                                                                                                                |
 | data.object.additionalProperty.displayTestimonials                              | boolean                               | displayTestimonials (`"true"`, `"false"`)                                                                                                                                                                                                                                                   |
 | data.object.additionalProperty.OfficeID                                         | string                                | office Id                                                                                                                                                                                                                                                                                   |
